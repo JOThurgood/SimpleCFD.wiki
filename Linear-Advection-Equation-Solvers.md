@@ -15,4 +15,42 @@ The main use of this code is to
 3. Demonstrate that C=1 for upwinding produces a perfect translation of the initial condition
 4. Demonstrate that C<1 introduces numerical diffusion of the profile during the evolution  
 
+The code is indep
 
+## User setup
+
+### User set conditions
+
+All modules and subroutines are self-contained within the single text file since it is so short.
+
+It is intended the user change user_control and (if you like) initial_conditions.f90
+
+It is fairly self explanatory:
+* INT nx : number of computational cells to use
+* REAL x_min and x_max : set the size of the 1D domain
+* REAL u : set characteristic speed 
+* REAL cfl : set a courant number. For upwinding, 1 is perfect, <1 shows dissipation, >1 is unstable 
+* REAL t_end: time to end the simulation.
+* INT nsteps : if >=0 then the code will output at this step. Set to -1 to run to t_end instead
+* LOGICAL ftcs and upwind : set one to true and the other false to choose the scheme
+* LOGICAL verbose : set to true to print some basic diagnostic stuff during evolution
+
+### Compiling and running the code
+
+Since its all in one file something like this should do:
+
+gfortran advect_1d_FD.f90 -o advect_1d_FD 
+
+./advect_1d_FD
+
+However, there is also a simple makefile.  
+
+### Output 
+
+The code saves the coordinates xb and the function a(x) as .dat files at the step it is terminating (either according to nsteps or t_end) to the current working directory. It also calls a simple python script to automatically render a simple plot of xb vs a(x). This is called "output.png" 
+
+You should be able to quickly clean this stuff up with "make clea" and "make cleanall" 
+
+## Examples 
+
+### FTCS - Fucked up time completely shite 
