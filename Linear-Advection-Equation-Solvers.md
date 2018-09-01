@@ -15,8 +15,6 @@ The main use of this code is to
 3. Demonstrate that C=1 for upwinding produces a perfect translation of the initial condition
 4. Demonstrate that C<1 introduces numerical diffusion of the profile during the evolution  
 
-The code is indep
-
 ## User setup
 
 ### User set conditions
@@ -52,5 +50,9 @@ The code saves the coordinates xb and the function a(x) as .dat files at the ste
 You should be able to quickly clean this stuff up with "make clea" and "make cleanall" 
 
 ## Examples 
+### FTCS - Forward Time Centred Space (Unconditionally unstable)
 
-### FTCS - Forward Time Centred Space 
+### Upwinding  (Conditionally Stable)
+
+### See also 
+The codes history is an independent Fortran implementation of the algorithms discussed in Chapter 4 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf (he also provides python scripts to do the same sort of solves if you are interested to see the different approaches). 
