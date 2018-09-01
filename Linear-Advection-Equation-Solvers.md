@@ -53,4 +53,4 @@ You should be able to quickly clean this stuff up with "make clea" and "make cle
 
 ## Examples 
 
-### FTCS - Fucked up time completely shite 
+### FTCS - Forward Time Centred Space 
