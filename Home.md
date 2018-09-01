@@ -2,7 +2,7 @@ Welcome to the SimpleCFD wiki!
 
 SimpleCFD repository contains the following solvers:
 
-## Linear Advection Equation Solvers
+## Linear Advection Equation
 ### 1D
 [1st Order Finite Difference Methods](https://github.com/JOThurgood/SimpleCFD/wiki/advect_1d_FD.f90)
 
