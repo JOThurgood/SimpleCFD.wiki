@@ -1,6 +1,6 @@
 Welcome to the SimpleCFD wiki!
 
-I expect this will be where the codes will be exclusively documented! 
+SimpleCFD repository contains the following solvers:
 
 ## Linear Advection Equation Solvers
 ### 1D
