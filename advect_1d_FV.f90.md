@@ -22,7 +22,7 @@ The code is more "complicated" than it needs to be for such a simple task, which
 
 All modules and subroutines are self-contained within the single text file since it is so short.
 
-It is intended the user change user_control and (if you like) initial_conditions.f90
+It is intended the user change user_control and (if you like) initial_conditions
 
 It is fairly self explanatory:
 *list the vars
