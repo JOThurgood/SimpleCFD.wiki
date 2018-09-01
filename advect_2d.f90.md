@@ -49,13 +49,10 @@ The code saves the coordinates xb and the function a(x) as .dat files at the ste
 You should be able to quickly clean this stuff up with "make clea" and "make cleanall" 
 
 ## Examples 
-### Spurious oscillations and gradient limiting
+### Strang Splitting
 
-say something like "! When CFL<1, if limiters off shows spurious oscillations in addition to numerical diffusion (as opposed to just diffusion in first order method w/ appropriate upwinding?) This highlights issues relating to Godunov's theorem and that in order to have a second-order accurate solution that is monotonic (doesn't introduce new minima and maxima) that the method itself must be nonlinear. Easiest to see for tophat initial condition."
 
-(they are original comments from the preamble) 
-
-### Another example
+### Other examples
 
 ### See also 
 The codes history is an independent Fortran implementation of the algorithms discussed in Chapter 4 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf (he also provides python scripts to do the same sort of solves if you are interested to see the different approaches). 
