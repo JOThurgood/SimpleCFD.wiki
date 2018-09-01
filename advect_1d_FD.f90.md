@@ -56,4 +56,4 @@ You should be able to quickly clean this stuff up with "make clea" and "make cle
 ### Upwinding  (Conditionally Stable)
 
 ### See also 
-The particular codes history is an independent Fortran implementation of the algorithms discussed in Chapter 4 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf (he also provides python scripts to do the same sort of solves if you are interested to see the different approaches). 
+This particular codes' history is as an independent Fortran implementation of the algorithms discussed in Chapter 4 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf (he also provides python scripts to do the same sort of solves if you are interested to see the different approaches). 
