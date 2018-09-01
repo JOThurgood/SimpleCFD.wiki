@@ -15,6 +15,8 @@ The main use of this code is to
 3. Demonstrate that C=1 for upwinding produces a perfect translation of the initial condition
 4. Demonstrate that C<1 introduces numerical diffusion of the profile during the evolution  
 
+The code is more "complicated" than it needs to be for such a simple task, which could other wise be coded as a rather simple script. It is broken into various modules and subroutines in anticipation of the requirements of a more sophisticated hydrodynamics code, where such a structure would be useful. 
+
 ## User setup
 
 ### User set conditions
