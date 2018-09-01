@@ -1,4 +1,3 @@
-# advect_1d_FD.f90
 
 Solves the 1D linear advection equation
 
