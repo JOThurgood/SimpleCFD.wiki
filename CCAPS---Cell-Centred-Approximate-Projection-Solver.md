@@ -56,7 +56,11 @@ Note I haven't took care to make sure the divergent colour bars have the white s
 
 The above can also be compared to the pyro code's results for the same problem at http://python-hydro.github.io/pyro2/incompressible_basics.html
 
-### Future expansion
+### Gauss-Seidel pollution test
+
+This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
+
+## Future expansion
 
 * Intend to add viscosity and other effects to continue learning about projection methods
 * non-periodic boundaries
