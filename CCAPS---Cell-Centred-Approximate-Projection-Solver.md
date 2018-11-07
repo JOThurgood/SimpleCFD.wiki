@@ -54,7 +54,9 @@ The output at `t_end=1` with `cfl=0.8` and `nx=128` `nx=ny`
 
 Note I haven't took care to make sure the divergent colour bars have the white set on zero, so there is an impression of lots of 'positive divergence' outside of the vorticity concentrations - this isn't the case, its just that zero has been automatically assigned a pinkish colour. It actually does very well. 
 
-The above can also be compared to the pyro code's results for the same problem at http://python-hydro.github.io/pyro2/incompressible_basics.html### Future expansion
+The above can also be compared to the pyro code's results for the same problem at http://python-hydro.github.io/pyro2/incompressible_basics.html
+
+### Future expansion
 
 * Intend to add viscosity and other effects to continue learning about projection methods
 * non-periodic boundaries
