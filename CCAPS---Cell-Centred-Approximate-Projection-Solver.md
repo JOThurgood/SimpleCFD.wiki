@@ -31,6 +31,8 @@ However, because I haven't yet written a multigrid solver, the poisson equations
 
 ## Test Cases
 
+These tests are built in and can be configured in `initial_conditions.f90` and `control.f90` in an obvious fashion (Minions test is the default setup).
+
 ### Minions' Convergence Test
 
 A simple doubly-periodic velocity field that has an analytical solution (simple translation in time). Allows computation of an error norm relative to the analytical solution, to act as a convergence test.
