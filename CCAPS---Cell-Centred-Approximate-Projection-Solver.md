@@ -52,7 +52,7 @@ The output at `t_end=1` with `cfl=0.8` and `nx=128` `nx=ny`
 ![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/curlu.png)
 ![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/divu.png)
 
-Note I haven't took care to make sure the divergent colour bars have the white set on zero, so there is an impression of lots of 'positive divergence' outside of the vorticity concentrations - this isn't the case, its just that zero has been automatically assigned a pinkish colour instead of white. It actually does very well. 
+Note I haven't took care to make sure the divergent colour bars have the white set on zero, so there is an impression of lots of 'positive divergence/vorticity' outside of the shear layer concentrations - this isn't the case, its just that zero has been automatically assigned a pinkish colour instead of white. It actually does very well. 
 
 The above can also be compared to the pyro code's results for the same problem at http://python-hydro.github.io/pyro2/incompressible_basics.html
 
