@@ -17,6 +17,7 @@ In short, it consists of (1) an explicit treatment of the advection using a dime
 * IO is basic at the moment - typical simple python image plots dumped at end of run. See `diagnostics.f90` and the files in `python_plotting` for ideas if you need to modify.
 * To build it type `make`
 * To remove the compiled binary and the output data, type `make clean`
+* To use debugging flags uncomment the relevant lines in `makefile`
 
 ### The Algorithm
 
