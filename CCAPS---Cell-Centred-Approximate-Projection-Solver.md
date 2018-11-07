@@ -19,6 +19,10 @@ In short, it consists of (1) an explicit treatment of the advection using a dime
 * To remove the compiled binary and the output data, type `make clean`
 * To use debugging flags uncomment the relevant lines in `makefile`
 
+### Caution
+
+* The code will let you set `dx \neq dy` in `control.f90` but some of the equations have used them, so it isn't robust for an irregular grid (yet, and likely never). 
+
 ### The Algorithm
 
 Currently, more-or-less as described in Chapter 14 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf
@@ -32,16 +36,25 @@ However, because I haven't yet written a multigrid solver, the poisson equations
 A simple doubly-periodic velocity field that has an analytical solution (simple translation in time). Allows computation of an error norm relative to the analytical solution, to act as a convergence test.
 
 The following plot shows the L2 norm of CCAPS running with no gradient limiters:
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/minions_convergence_test/convergence.png)
 
-image
 
 which confirms the code has second-order convergence (the slope shown is the expected second order slope based on the error in the lowest resolution case).
 
 ### Double-periodic shear layer
 
- 
+Write something insightful about this test here.
 
-### Future expansion
+The output at `t_end=1` with `cfl=0.8` and `nx=128` `nx=ny` 
+
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/u.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/v.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/curlu.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/divu.png)
+
+Note I haven't took care to make sure the divergent colour bars have the white set on zero, so there is an impression of lots of 'positive divergence' outside of the vorticity concentrations - this isn't the case, its just that zero has been automatically assigned a pinkish colour. It actually does very well. 
+
+The above can also be compared to the pyro code's results for the same problem at http://python-hydro.github.io/pyro2/incompressible_basics.html### Future expansion
 
 * Intend to add viscosity and other effects to continue learning about projection methods
 * non-periodic boundaries
