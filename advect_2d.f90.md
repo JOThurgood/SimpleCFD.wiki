@@ -1,4 +1,4 @@
-Solves the 1D linear advection equation in conservative form
+Solves the 2D linear advection equation in conservative form
 
    a_t + [f(a)]_x + [g(a)]_y=0
    f(a) = u*a
