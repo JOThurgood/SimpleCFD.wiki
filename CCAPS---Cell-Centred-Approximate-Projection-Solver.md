@@ -29,7 +29,19 @@ However, because I haven't yet written a multigrid solver, the poisson equations
 
 ### Minions' Convergence Test
 
+A simple doubly-periodic velocity field that has an analytical solution (simple translation in time). Allows computation of an error norm relative to the analytical solution, to act as a convergence test.
+
+The following plot shows the L2 norm of CCAPS running with no gradient limiters:
+
+image
+
+which confirms the code has second-order convergence (the slope shown is the expected second order slope based on the error in the lowest resolution case).
+
+### Double-periodic shear layer
+
+ 
+
 ### Future expansion
 
 * Intend to add viscosity and other effects to continue learning about projection methods
-
+* non-periodic boundaries
