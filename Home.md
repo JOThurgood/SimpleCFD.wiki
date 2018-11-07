@@ -18,3 +18,6 @@ SimpleCFD repository contains the following solvers:
 ## Euler Equations 
 ### Exact Solutions 
 [1D Exact Riemann Solver](https://github.com/JOThurgood/SimpleCFD/wiki/ers_euler_1d.f90)
+
+## Incompressible Flow
+### CCAPS - Cell Centred Approximate Projection Solver
