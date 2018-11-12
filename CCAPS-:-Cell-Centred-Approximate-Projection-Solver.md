@@ -25,9 +25,12 @@ In short, it consists of (1) an explicit treatment of the advection using a dime
 
 ### The Algorithm
 
-Currently, more-or-less as described in Chapter 14 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf
+Currently, the core algorithm is more-or-less as described in Chapter 14 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf
 
 However, because I haven't yet written a multigrid solver, the poisson equations are solved via Gauss-Seidel iteration. This seems just as good in terms of errors but is _much worse_ in terms of iterations required for each projection.
+
+Viscosity is implemented as discussed in Bell, Coella and Howell 1991 (10.2514/6.1991-1560) except for using approximate projection and different gradient limiting. 
+
 
 ## Test Cases
 
