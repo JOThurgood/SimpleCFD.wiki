@@ -1,4 +1,4 @@
-## Overview
+# Overview
 
 CCAPS solves the incompressible flow equations 
 
@@ -32,10 +32,11 @@ However, because I haven't yet written a multigrid solver, the poisson equations
 Viscosity is implemented as discussed in Bell, Coella and Howell 1991 (10.2514/6.1991-1560) except for using approximate projection and different gradient limiting. 
 
 
-## Test Cases
+# Test Cases
 
 These tests are built in and can be configured in `initial_conditions.f90` and `control.f90` in an obvious fashion (Minions test is the default setup).
 
+## Inviscid tests 
 ### Minions' Convergence Test
 
 A simple doubly-periodic velocity field that has an analytical solution (simple translation in time). Allows computation of an error norm relative to the analytical solution, to act as a convergence test.
@@ -64,6 +65,19 @@ The above can also be compared to the pyro code's results for the same problem a
 ### Gauss-Seidel pollution test
 
 This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
+
+## Viscous Tests
+
+### Inviscid minion
+
+Extension of minion's problem to viscous case . Diffuses to equilibrium, but still provides an analytical reference.
+
+### Lid-driven cavity
+
+### Gauss-Seidel diffusion equation test
+
+This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
+
 
 ## Future expansion
 
