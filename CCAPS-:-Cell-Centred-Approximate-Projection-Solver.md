@@ -82,9 +82,9 @@ The problem considers the case of no-slip (u=v=0) boundaries on 3 faces and a co
 
 **Lid-driven cavity: Velocity along central vertical cut**
 
-We compare velocity in the central vertical line (obtained by averaging the two cell centered data points to the left and right) to Table 1 of Ghai+82. Their table tabulates values of u on this cut at select points (i.e. not their whole discritisation, which is fairly-high resolution) for various Re. These data points are shown as blue, and CCAPS actual data points (i,e, all of them for a given ny) are shown in red. 
+We compare velocity in the central vertical line (obtained by averaging the two cell centered data points to the left and right) to Table 1 of Ghai+82. Their table tabulates values of u on this cut at select points (i.e. not their whole discritisation, which is fairly-high resolution) for various Re. These *selected* data points are shown as blue, and all of the CCAPS actual data points for a given run are shown in red. 
 
-**Re = 1e4, nx=ny=32** 
+**Re = 1e3, nx=ny=32** 
 
 ![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/stream.gif)
 
@@ -94,11 +94,11 @@ For such a low resolution does alright qualitatively, if we compare to the vorte
 
 NB Ghia give edge centred values. I only show the cell centred in the domain, so there isn't a point u=1 at y=1 shown on the plot (but u=1 is indeed true at the boundary, its just the IO routines don't output the face vars / ghost vars)
 
-**Re = 1e4, nx=ny=64** 
-
-**Re = 1e4, nx=ny=128** 
+**Re = 1e3, nx=ny=64** 
 
 **Re = 1e3, nx=ny=128** 
+
+**Re = 1e2, nx=ny=32** 
 
 Overall, the no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
 
