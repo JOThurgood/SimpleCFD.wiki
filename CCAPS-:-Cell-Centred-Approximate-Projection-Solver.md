@@ -11,9 +11,10 @@ In short, it consists of (1) an explicit treatment of the advection using a dime
 ### Using the code
 
 * No post-compile input decks - user setup required before compilation (don't worry, its lightweight and compiles fast)
-* User should principally edit two files to configure a simulation
-* `initial_conditions.f90` - set your conditions on the velocity field and other simulation data in a simple loop, or select pre-configured test cases.
-* `control.f90` - user control variables and options (e.g., end time, max number of steps, grid and domain size, slope limiters ...)
+* User should principally edit two files to configure a simulation:
+* `initial_conditions.f90` - set your conditions on the velocity field and other simulation data in a simple loop.
+* `control.f90` - user control variables and options (e.g., end time, max number of steps, grid and domain size,  boundary conditions, slope limiters ...)
+* user initial condiitons and control variables can be overwritten with pre-configured test cases by setting the appropriate logical in `control.f90'
 * IO is basic at the moment - typical simple python image plots dumped at end of run. See `diagnostics.f90` and the files in `python_plotting` for ideas if you need to modify.
 * To build it type `make`
 * To remove the compiled binary and the output data, type `make clean`
@@ -25,11 +26,11 @@ In short, it consists of (1) an explicit treatment of the advection using a dime
 
 ### The Algorithm
 
-Currently, the core algorithm is more-or-less as described in Chapter 14 of this excellent book http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf
+Currently, the core algorithm is more-or-less as described in [Chapter 14 of this excellent book](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf)
 
 However, because I haven't yet written a multigrid solver, the poisson equations are solved via Gauss-Seidel iteration. This seems just as good in terms of errors but is _much worse_ in terms of iterations required for each projection.
 
-Viscosity is implemented as discussed in Bell, Coella and Howell 1991 (10.2514/6.1991-1560) except for using approximate projection and different gradient limiting. 
+Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. 
 
 
 # Test Cases
@@ -74,6 +75,19 @@ Extension of minion's problem to viscous case . Diffuses to equilibrium, but sti
 
 ### Lid-driven cavity
 
+This is apparently a bit of a standard test for viscous incompressible flow. [Ghia+82](https://doi.org/10.1016/0021-9991(82)90058-4) is considered trustworthy and provides tabulated data as a point of comparison, which I use here.
+
+The problem considers the case of no-slip (u=v=0) boundaries on 3 faces and a constant driving of velocity 1 tangent to the other (which is impermeable to the normal coordinate). It should evolve towards a steady-state given the constant driving. See e.g. https://www.cfd-online.com/Wiki/Lid-driven_cavity_problem 
+
+
+**Lid-driven cavity: Velocity along central vertical cut**
+
+We compare velocity in the central vertical line (obtained by averaging the two cell centered data points to the left and right) to Table 1 of Ghai+82. Their table tabulates values of u on this cut at select points (i.e. not their whole discritisation, which is fairly-high resolution) for various Re. These data points are shown as blue, and CCAPS actual data points (i,e, all of them for a given ny) are shown in red. 
+
+
+The no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
+
+
 ### Gauss-Seidel diffusion equation test
 
 This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
@@ -81,5 +95,4 @@ This is documented elsewhere in the wiki (except it isn't yet, so put a link her
 
 ## Future expansion
 
-* Intend to add viscosity and other effects to continue learning about projection methods
-* non-periodic boundaries
+* Further generalisation of boundary conditions + better handling (perhaps doing this in a 'object orientated fortran' paradigm would avoid a lot of repetitive coding?)
