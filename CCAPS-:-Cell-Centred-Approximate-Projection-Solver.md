@@ -69,9 +69,7 @@ This is documented elsewhere in the wiki (except it isn't yet, so put a link her
 
 ## Viscous Tests
 
-### Inviscid minion
-
-Extension of minion's problem to viscous case . Diffuses to equilibrium, but still provides an analytical reference.
+Disclaimer - I'm not 100% sure viscosity is working properly yet.
 
 ### Lid-driven cavity
 
