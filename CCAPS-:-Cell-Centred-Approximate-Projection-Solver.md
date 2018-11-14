@@ -98,14 +98,9 @@ NB Ghia give edge centred values. I only show the cell centred in the domain, so
 
 ![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/ghia.gif)
 
-For such a low resolution does alright qualitatively, if we compare to the vortex / streamline structure in Ghia. Perhaps unsurprisingly, though, it struggles a bit in the boundary layers due to the coarseness and we don't get good agreement with the tabulated data there.  Nonetheless, the extent of the corner vortices appears to be about right.
+Higher Re are more challenging.  For such a low resolution does alright qualitatively, if we compare to the vortex / streamline structure in Ghia. This is in the sense of the extent of the corner vortices appearing to be about right. Perhaps unsurprisingly, though, it struggles a bit in the boundary layers due to the coarseness and we don't get good agreement with the tabulated data there.   
 
-
-**Re = 1e3, nx=ny=64** 
-
-**Re = 1e3, nx=ny=128** 
-
-(need to see what happens for the more 
+(need to see  what happens at higher re and larger nx, but these take a long time to do so want to just off load it to an old server to run for a few days in lieu of parallelising the code / implementing multigrid at this stage)
 
 Overall, the no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
 
