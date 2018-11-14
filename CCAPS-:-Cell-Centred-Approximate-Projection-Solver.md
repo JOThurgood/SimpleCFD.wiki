@@ -94,7 +94,13 @@ For such a low resolution does alright qualitatively, if we compare to the vorte
 
 NB Ghia give edge centred values. I only show the cell centred in the domain, so there isn't a point u=1 at y=1 shown on the plot (but u=1 is indeed true at the boundary, its just the IO routines don't output the face vars / ghost vars)
 
-The no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
+**Re = 1e4, nx=ny=64** 
+
+**Re = 1e4, nx=ny=128** 
+
+**Re = 1e3, nx=ny=128** 
+
+Overall, the no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
 
 
 ### Gauss-Seidel diffusion equation test
