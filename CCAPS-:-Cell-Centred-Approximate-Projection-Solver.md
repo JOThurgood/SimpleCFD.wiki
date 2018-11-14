@@ -84,6 +84,15 @@ The problem considers the case of no-slip (u=v=0) boundaries on 3 faces and a co
 
 We compare velocity in the central vertical line (obtained by averaging the two cell centered data points to the left and right) to Table 1 of Ghai+82. Their table tabulates values of u on this cut at select points (i.e. not their whole discritisation, which is fairly-high resolution) for various Re. These data points are shown as blue, and CCAPS actual data points (i,e, all of them for a given ny) are shown in red. 
 
+**Re = 1e4, nx=ny=32** 
+
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/stream.gif)
+
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/ghia.gif)
+
+For such a low resolution does alright qualitatively, if we compare to the vortex / streamline structure in Ghia. Perhaps unsurprisingly, though, it struggles a bit in the boundary layers due to the coarseness.  
+
+NB Ghia give edge centred values. I only show the cell centred in the domain, so there isn't a point u=1 at y=1 shown on the plot (but u=1 is indeed true at the boundary, its just the IO routines don't output the face vars / ghost vars)
 
 The no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
 
