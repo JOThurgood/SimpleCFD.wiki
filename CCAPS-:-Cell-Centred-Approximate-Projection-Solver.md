@@ -4,7 +4,7 @@ CCAPS solves the incompressible flow equations
 
 `put equations here`
 
-using a "projection method". 
+using a "projection method". Currently can handle a uniform viscosity in the case of a homogenous (uniform density) fluid, or an inviscid variable-density fluid. 
 
 In short, it consists of (1) an explicit treatment of the advection using a dimensionally-unspilt, second-order accurate finite volume method (Godunov? double check) and (2) simultaneous projection of the resulting velocities onto the constraint manifold and pressure update by the solution of a Poisson equation (at both the half-and full time levels).
 
@@ -32,6 +32,7 @@ However, because I haven't yet written a multigrid solver, the poisson equations
 
 Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. 
 
+Density variation is incorporated in a sort-of-similar way to [Bell and Marcus 1992]() (different facings on variables are used). (https://doi.org/10.1016/0021-9991(92)90011-M). 
 
 # Test Cases
 
