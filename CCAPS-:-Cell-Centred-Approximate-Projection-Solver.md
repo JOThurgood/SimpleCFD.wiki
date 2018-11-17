@@ -98,7 +98,7 @@ NB Ghia give edge centred values. I only show the cell centred in the domain, so
 
 ![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/ghia.gif)
 
-Higher Re are more challenging.  For such a low resolution does alright qualitatively, if we compare to the vortex / streamline structure in Ghia. This is in the sense of the extent of the corner vortices appearing to be about right. Perhaps unsurprisingly, though, it struggles a bit in the boundary layers due to the coarseness and we don't get good agreement with the tabulated data there.   
+Increasingly high Re is more challenging, but for 1000 it still does well in both the qualitative (compare the vortex / streamline structure to Ghia) and quantitative sense (the tabulated data). It even copes in the boundary layer (albeit its somewhat under-sampled, but the points appear to be where they should compared to Ghias points) which I was surprised at given the 32x32 resolution. 
 
 (need to see  what happens at higher re and larger nx, but these take a long time to do so want to just off load it to an old server to run for a few days in lieu of parallelising the code / implementing multigrid at this stage)
 
