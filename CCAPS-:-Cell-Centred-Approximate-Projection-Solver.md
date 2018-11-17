@@ -6,7 +6,7 @@ CCAPS solves the incompressible flow equations
 
 using a "projection method". Currently can handle a uniform viscosity in the case of a homogenous (uniform density) fluid, or an inviscid variable-density fluid. 
 
-In short, it consists of (1) an explicit treatment of the advection using a dimensionally-unspilt, second-order accurate finite volume method (Godunov? double check) and (2) simultaneous projection of the resulting velocities onto the constraint manifold and pressure update by the solution of a Poisson equation (at both the half-and full time levels).
+In short, it consists of (1) an explicit treatment of the advection using a dimensionally-unspilt, second-order accurate finite volume method (higher order Godunov) and (2) simultaneous projection of the resulting velocities onto the constraint manifold and pressure update by the solution of a Poisson equation (at both the half-and full time levels). Viscosity and variable density are built on top of this core idea.
 
 ### Using the code
 
