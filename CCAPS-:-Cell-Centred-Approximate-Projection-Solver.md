@@ -110,6 +110,10 @@ Overall, the no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work we
 
 This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
 
+## Variable density tests
+
+### Rayleigh Taylor instability
+<put here> 
 
 ## Future expansion
 
