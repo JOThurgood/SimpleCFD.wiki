@@ -37,33 +37,33 @@ Automatically checks user initial conditions for pressure positivity / evolution
 
 **Sod's Test** 
 
-![Test 1: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test1/rho.png)
-![Test 1: U](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test1/u.png)
-![Test 1: p](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test1/p.png)
-![Test 1: en](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test1/en.png)
+![Test 1: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test1/rho.png)
+![Test 1: U](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test1/u.png)
+![Test 1: p](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test1/p.png)
+![Test 1: en](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test1/en.png)
 
 **1-2-3 (Double Rarefaction) Test** 
 
-![Test 2: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test2/rho.png)
-![Test 2: U](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test2/u.png)
-![Test 2: p](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test2/p.png)
-![Test 2: en](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test2/en.png)
+![Test 2: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test2/rho.png)
+![Test 2: U](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test2/u.png)
+![Test 2: p](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test2/p.png)
+![Test 2: en](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test2/en.png)
 
 
 **Left-half Woodward + Colella blast problem**
-![Test 3: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test3/rho.png)
-![Test 3: U](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test3/u.png)
-![Test 3: p](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test3/p.png)
-![Test 3: en](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test3/en.png)
+![Test 3: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test3/rho.png)
+![Test 3: U](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test3/u.png)
+![Test 3: p](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test3/p.png)
+![Test 3: en](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test3/en.png)
 
 **Right-half Woodward + Colella blast problem**
-![Test 4: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test4/rho.png)
-![Test 4: U](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test4/u.png)
-![Test 4: p](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test4/p.png)
-![Test 4: en](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test4/en.png)
+![Test 4: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test4/rho.png)
+![Test 4: U](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test4/u.png)
+![Test 4: p](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test4/p.png)
+![Test 4: en](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test4/en.png)
 
 **Full Woodward + Colella blast problem (colliding shocks)**
-![Test 5: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test5/rho.png)
-![Test 5: U](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test5/u.png)
-![Test 5: p](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test5/p.png)
-![Test 5: en](https://github.com/JOThurgood/SimpleCFD/blob/master/euler/exact_riemann_solvers/testing/test5/en.png)
+![Test 5: Rho](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test5/rho.png)
+![Test 5: U](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test5/u.png)
+![Test 5: p](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test5/p.png)
+![Test 5: en](https://github.com/JOThurgood/SimpleCFD/blob/master/compressible/exact_riemann_solvers/testing/test5/en.png)
