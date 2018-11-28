@@ -15,7 +15,7 @@ SimpleCFD repository contains the following solvers:
 ### 1D 
 [2nd Order Finite Volume with limiters](https://github.com/JOThurgood/SimpleCFD/wiki/burgers1.f90)
 
-## Euler Equations 
+## Compressible Flow / Euler Equations 
 ### Exact Solutions 
 [1D Exact Riemann Solver](https://github.com/JOThurgood/SimpleCFD/wiki/Exact-Riemann-solver)
 
