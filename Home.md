@@ -12,7 +12,7 @@ SimpleCFD repository contains the following solvers:
 
 ## Burgers' Equation (nonlinear advection)
 
-### 1D 
+### 2D 
 [2nd Order Finite Volume with limiters](https://github.com/JOThurgood/SimpleCFD/wiki/burgers1.f90)
 
 ## Compressible Flow / Euler Equations 
