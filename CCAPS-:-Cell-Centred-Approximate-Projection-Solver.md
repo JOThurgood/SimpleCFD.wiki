@@ -44,7 +44,7 @@ These tests are built in and can be configured in `initial_conditions.f90` and `
 A simple doubly-periodic velocity field that has an analytical solution (simple translation in time). Allows computation of an error norm relative to the analytical solution, to act as a convergence test.
 
 The following plot shows the L2 norm of CCAPS running with no gradient limiters:
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/minions_convergence_test/convergence.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/minions_convergence_test/convergence.png)
 
 
 which confirms the code has second-order convergence (the slope shown is the expected second order slope based on the error in the lowest resolution case).
@@ -55,10 +55,10 @@ Write something insightful about this test here.
 
 The output at `t_end=1` with `cfl=0.8` and `nx=128` `nx=ny` 
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/u.png)
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/v.png)
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/curlu.png)
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/shear_test/128_output/divu.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/shear_test/128_output/u.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/shear_test/128_output/v.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/shear_test/128_output/curlu.png)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/shear_test/128_output/divu.png)
 
 Note I haven't took care to make sure the divergent colour bars have the white set on zero, so there is an impression of lots of 'positive divergence/vorticity' outside of the shear layer concentrations - this isn't the case, its just that zero has been automatically assigned a pinkish colour instead of white. It actually does very well. 
 
@@ -85,9 +85,9 @@ We compare velocity in the central vertical line (obtained by averaging the two 
 
 **Re = 1e2, nx=ny=32** 
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re_100/stream.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re_100/stream.gif)
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re_100/ghia.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re_100/ghia.gif)
 
 We get a steady state pretty quick and get good agreement with Table 1 of Ghia+ despite using significantly lower resolution (this is likely a clue that Re=1e2 is not hard to model). [It seems to do just as well as the commercial code FLUENT](https://www.cfd-online.com/Wiki/Lid-driven_cavity_problem)
 
@@ -95,9 +95,9 @@ NB Ghia give edge centred values. I only show the cell centred in the domain, so
 
 **Re = 1e3, nx=ny=32** 
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/stream.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re1000/stream.gif)
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/projection_methods/CCAPS/tests/lid_test/lid_32_re1000/ghia.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re1000/ghia.gif)
 
 Increasingly high Re is more challenging, but for 1000 it still does well in both the qualitative (compare the vortex / streamline structure to Ghia) and quantitative sense (the tabulated data). It even copes in the boundary layer (albeit its somewhat under-sampled, but the points appear to be where they should compared to Ghias points) which I was surprised at given the 32x32 resolution. 
 
