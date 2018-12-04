@@ -70,8 +70,6 @@ This is documented elsewhere in the wiki (except it isn't yet, so put a link her
 
 ## Viscous Tests
 
-Disclaimer - I'm not 100% sure viscosity is working properly yet.
-
 ### Lid-driven cavity
 
 This is apparently a bit of a standard test for viscous incompressible flow. [Ghia+82](https://doi.org/10.1016/0021-9991(82)90058-4) is considered trustworthy and provides tabulated data as a point of comparison, which I use here.
