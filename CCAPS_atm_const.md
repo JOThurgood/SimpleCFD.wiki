@@ -1,8 +1,8 @@
 # Overview 
 
-This is a version of the Cell Centred Approximate Projection Solver [CCAPS](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver) for the specific case of a time-independent background state in hydrostatic equilibrium (HSE). 
+This is a version of the Cell Centred Approximate Projection Solver [CCAPS](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver) for the specific case of a time-independent background state in hydrostatic equilibrium (HSE). It allows for atmospheric compression / expansion effects, and so is not fully incompressible (but is still "sound-proof"). 
 
-The code has been split into different versions because tracking options for the various classes of model equations and extra physics options was becoming unwieldy. Given the point of SimpleCFD, the extra reproduction of core code is acceptable given the gains in clarity, etc.
+The code has been split into different versions because tracking options for the various classes of model equations and extra physics options was becoming unwieldy. Given the main objectives of SimpleCFD, the extra reproduction of core code is acceptable given the gains in clarity, etc.
 
 # Model / Algorithm 
 `ccaps_atm_const` solves the equations:
