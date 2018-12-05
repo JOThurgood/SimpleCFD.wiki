@@ -24,4 +24,8 @@ SimpleCFD repository contains the following solvers:
 
 [CCAPS](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)
 
-[Projection test](link)
+[Projection tests](link)
+
+# Low Mach Flow
+## Steady atmosphere in hydrostatic equilibrium 
+[CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const)
