@@ -26,6 +26,6 @@ SimpleCFD repository contains the following solvers:
 
 [Projection tests](link)
 
-# Low Mach Flow
-## Steady atmosphere in hydrostatic equilibrium 
+## Low Mach Flow
+### Steady atmosphere in hydrostatic equilibrium 
 [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const)
