@@ -9,20 +9,3 @@ Generally, the code has been split into different versions because tracking opti
 Specifically, this was split to thin out extraneous options from the existing code before making modifications necessary to tread background state subtracted models. 
 
 [See the main CCAPS wiki for further information, testing etc.](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)
-
-# Test cases
-
-These tests are built in and can be configured in `initial_conditions.f90` and `control.f90`.
-
-## Homogeneous sanity checks
-The code can run the same homogeneous density cases (minion and shear) as the main CCAPS code and finds agreement. 
-
-## Maintenance of a stable atmosphere 
-
-## Rayleigh Taylor Instability 
-
-Can be run for an RTI and compared to CCAPS_vardens (ADD LINK), which is a variable density / no background state solver. Put figures here.
-
-## Buoyant bubble 
-
-Can also be compared to CCAPS_vardens. Put figures here. 
