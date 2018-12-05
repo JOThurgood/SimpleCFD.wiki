@@ -32,7 +32,7 @@ However, because I haven't yet written a multigrid solver, the poisson equations
 
 Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. 
 
-Density variation is incorporated in a sort-of-similar way to [Bell and Marcus 1992]() (different facings on variables are used). (https://doi.org/10.1016/0021-9991(92)90011-M). 
+Density variation is incorporated in a sort-of-similar way to [Bell and Marcus 1992]() (different facings on variables are used, and viscosity is neglected). (https://doi.org/10.1016/0021-9991(92)90011-M). 
 
 # Test Cases
 
