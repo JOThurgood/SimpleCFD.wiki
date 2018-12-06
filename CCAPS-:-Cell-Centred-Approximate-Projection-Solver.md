@@ -34,7 +34,7 @@ Viscosity and variable density are built on top of this core idea.
 
 Currently, the core algorithm is more-or-less as described in [Chapter 14 of this excellent book](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf)
 
-However, because I haven't yet written a multigrid solver, the poisson equations are solved via Gauss-Seidel iteration. This seems just as good in terms of errors but is _much worse_ in terms of iterations required for each projection.
+However, because I haven't yet written a multigrid solver, the poisson equations are solved via Gauss-Seidel iteration. This seems just as good in terms of errors but is _much worse_ in terms of iterations required for each projection. **This will be changed for 2D MG soon.**
 
 Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. 
 
