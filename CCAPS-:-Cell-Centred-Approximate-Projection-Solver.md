@@ -10,7 +10,7 @@ In short, it consists of (1) an explicit treatment of the advection using a dime
 
 Viscosity and variable density are built on top of this core idea.
 
-Other separate versions of CCAPS exist for more specialised models, see also:
+*Other separate versions of CCAPS exist for more specialised models*, see also:
 
 * [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const) a version of the code for time-independent background atmospheres in hydrostatic equilibrium in the Low Mach regime (not fully incompressible, but still sound-proof). 
 
