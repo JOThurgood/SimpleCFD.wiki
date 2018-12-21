@@ -12,7 +12,7 @@ SimpleCFD repository contains the following solvers:
 [CCAPS](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)
 
 ## Low Mach Flow
-### Steady atmosphere in hydrostatic equilibrium 
+### Steady background atmosphere in hydrostatic equilibrium 
 [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const)
 
 ## Multigrid 
