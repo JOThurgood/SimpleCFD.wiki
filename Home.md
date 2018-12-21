@@ -15,6 +15,9 @@ SimpleCFD repository contains the following solvers:
 ### 2D 
 [2nd Order Finite Volume with limiters](https://github.com/JOThurgood/SimpleCFD/wiki/burgers1.f90)
 
+## Multigrid 
+[2D Multigrid module - ultra-efficient iterative method for general classes of elliptic equations](https://github.com/JOThurgood/SimpleCFD/wiki/multigrid.f90)
+
 ## Compressible Flow / Euler Equations 
 ### Exact Solutions 
 [1D Exact Riemann Solver](https://github.com/JOThurgood/SimpleCFD/wiki/Exact-Riemann-solver)
@@ -23,8 +26,6 @@ SimpleCFD repository contains the following solvers:
 ### CCAPS - Cell Centred Approximate Projection Solver
 
 [CCAPS](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)
-
-[Projection tests](link)
 
 ## Low Mach Flow
 ### Steady atmosphere in hydrostatic equilibrium 
