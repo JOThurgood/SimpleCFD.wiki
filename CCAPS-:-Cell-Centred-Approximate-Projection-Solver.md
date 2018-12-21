@@ -14,17 +14,31 @@ Viscosity and variable density are built on top of this core idea.
 
 * [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const) a version of the code for time-independent background atmospheres in hydrostatic equilibrium in the Low Mach regime (not fully incompressible, but still sound-proof). 
 
-### Using the code
+### Building the code
+Currently uses cmake to produce a makefile with the proper linking etc.
 
-* No post-compile input decks - user setup required before compilation (don't worry, its lightweight and compiles fast)
+* Make a directory to keep cmakes junk in
+    * `mkdir build` 
+    * `cd build`
+* Use cmake to produce a makefile (dont have to repeat this often, just if change compiler flags or add files to source), then run the makefile (do this every time you edit the source).
+    * `cmake ..`
+    * `make`
+* Move back up to the main directory and execute CCAPS
+    * `cd ..`
+    * `./bin/CCAPS`
+* There is a script to cleanup the output and the compiled binary
+    * `./clean.sh`
+
+### Editing the code setup and output
+
+* No post-compile input decks - user setup required before compilation (don't worry, its lightweight and compiles fast).
 * User should principally edit two files to configure a simulation:
 * `initial_conditions.f90` - set your conditions on the velocity field and other simulation data in a simple loop.
 * `control.f90` - user control variables and options (e.g., end time, max number of steps, grid and domain size,  boundary conditions, slope limiters ...)
-* user initial condiitons and control variables can be overwritten with pre-configured test cases by setting the appropriate logical in `control.f90'
+* `subroutine setup_mg` in `setup.f90` can be edited to pass alternative boundaries to the multigrid solver for the projection and diffusion.
+* user initial condiitons and control variables can be overwritten with pre-configured test cases by setting the appropriate logical in `control.f90`
 * IO is basic at the moment - typical simple python image plots dumped at end of run. See `diagnostics.f90` and the files in `python_plotting` for ideas if you need to modify.
-* To build it type `make`
-* To remove the compiled binary and the output data, type `make clean`
-* To use debugging flags uncomment the relevant lines in `makefile`
+
 
 ### Caution
 
@@ -32,11 +46,11 @@ Viscosity and variable density are built on top of this core idea.
 
 ### The Algorithm
 
-Currently, the core algorithm is more-or-less as described in [Chapter 14 of this excellent book](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf)
+Currently, the core algorithm is more-or-less as described in [Chapter 14 of Zingale's book.](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf)
 
-However, because I haven't yet written a multigrid solver, the poisson equations are solved via Gauss-Seidel iteration. This seems just as good in terms of errors but is _much worse_ in terms of iterations required for each projection. **This will be changed for 2D MG soon.**
+The projections are handled via the `SimpleCFD/multigrid` module, details (including testing) are here **add link**. 
 
-Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. 
+Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. The viscous diffusion is accounted for implicitly, also using the multigrid method.
 
 Density variation is incorporated in a sort-of-similar way to [Bell and Marcus 1992]() (different facings on variables are used, and viscosity is neglected). (https://doi.org/10.1016/0021-9991(92)90011-M). 
 
@@ -70,9 +84,6 @@ Note I haven't took care to make sure the divergent colour bars have the white s
 
 The above can also be compared to the pyro code's results for the same problem at http://python-hydro.github.io/pyro2/incompressible_basics.html
 
-### Gauss-Seidel pollution test
-
-This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
 
 ## Viscous Tests
 
@@ -80,7 +91,7 @@ This is documented elsewhere in the wiki (except it isn't yet, so put a link her
 
 This is apparently a bit of a standard test for viscous incompressible flow. [Ghia+82](https://doi.org/10.1016/0021-9991(82)90058-4) is considered trustworthy and provides tabulated data as a point of comparison, which I use here.
 
-The problem considers the case of no-slip (u=v=0) boundaries on 3 faces and a constant driving of velocity 1 tangent to the other (which is impermeable to the normal coordinate). It should evolve towards a steady-state given the constant driving. 
+The problem considers the case of no-slip (u=v=0, ZG pressure) boundaries on 3 faces and a constant driving of velocity 1 tangent to the other (which is impermeable to the normal coordinate). It should evolve towards a steady-state given the constant driving. 
 
 
 **Lid-driven cavity: Velocity along central vertical cut**
@@ -89,9 +100,9 @@ We compare velocity in the central vertical line (obtained by averaging the two 
 
 **Re = 1e2, nx=ny=32** 
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re_100/stream.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/nx32_re1e2/stream.gif)
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re_100/ghia.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/nx32_re1e2/ghia.gif)
 
 We get a steady state pretty quick and get good agreement with Table 1 of Ghia+ despite using significantly lower resolution (this is likely a clue that Re=1e2 is not hard to model). [It seems to do just as well as the commercial code FLUENT](https://www.cfd-online.com/Wiki/Lid-driven_cavity_problem)
 
@@ -99,9 +110,9 @@ NB Ghia give edge centred values. I only show the cell centred in the domain, so
 
 **Re = 1e3, nx=ny=32** 
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re1000/stream.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/nx32_re1e3/stream.gif)
 
-![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/lid_32_re1000/ghia.gif)
+![](https://github.com/JOThurgood/SimpleCFD/blob/master/incompressible/CCAPS/tests/lid_test/nx32_re1e3/ghia.gif)
 
 Increasingly high Re is more challenging, but for 1000 it still does well in both the qualitative (compare the vortex / streamline structure to Ghia) and quantitative sense (the tabulated data). It even copes in the boundary layer (albeit its somewhat under-sampled, but the points appear to be where they should compared to Ghias points) which I was surprised at given the 32x32 resolution. 
 
@@ -109,16 +120,7 @@ Increasingly high Re is more challenging, but for 1000 it still does well in bot
 
 Overall, the no-slip boundaries on `x_min`, `x_max`, and `y_min` seem to work well, as does the driving on `y_max`. However, I really should run this test with different faces being the driven one. (i.e. the test gives me some confidence in the handling of viscous diffusion and the implementation of that particular combination of boundaries)
 
-
-### Gauss-Seidel diffusion equation test
-
-This is documented elsewhere in the wiki (except it isn't yet, so put a link here when you add a page)
-
 ## Variable density tests
 
 ### Rayleigh Taylor instability
 <put here> 
-
-## Future expansion
-
-* Further generalisation of boundary conditions + better handling (perhaps doing this in a 'object orientated fortran' paradigm would avoid a lot of repetitive coding?)
