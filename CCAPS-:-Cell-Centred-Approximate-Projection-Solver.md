@@ -48,7 +48,7 @@ Currently uses cmake to produce a makefile with the proper linking etc.
 
 Currently, the core algorithm is more-or-less as described in [Chapter 14 of Zingale's book.](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf)
 
-The projections are handled via the `SimpleCFD/multigrid` module, details (including testing) are here **add link**. 
+The projections are handled via the `SimpleCFD/multigrid` module, [details (including testing) are here](https://github.com/JOThurgood/SimpleCFD/wiki/multigrid.f90) 
 
 Viscosity is implemented as discussed in [Bell, Coella and Howell 1991](https://doi.org/10.2514/6.1991-1560) except for using an approximate projection and different limiters. The viscous diffusion is accounted for implicitly, also using the multigrid method.
 
