@@ -25,6 +25,9 @@ Currently uses cmake to produce a makefile with the proper linking etc.
 * Use cmake to produce a makefile (dont have to repeat this often, just if change compiler flags or add files to source), then run the makefile (do this every time you edit the source).
     * `cmake ..`
     * `make`
+* You can also use cmake options for debugging here, e.g. instead of the above do
+    * `cmake -DCMAKE_BUILD_TYPE=Debug ..`
+    * `make`
 * Move back up to the main directory and execute CCAPS
     * `cd ..`
     * `./bin/CCAPS`
