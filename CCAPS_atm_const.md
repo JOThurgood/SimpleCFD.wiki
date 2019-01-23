@@ -11,7 +11,7 @@ BLAH!
 
 Using (more-or-less) the method outlined in [Chapter 15 of this book.](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf) 
 
-See also the [main CCAPS wiki.](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)
+**For further details (such as how to build, run, setup a problem) see also the [main CCAPS wiki.](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)**
 
 # Test cases
 
