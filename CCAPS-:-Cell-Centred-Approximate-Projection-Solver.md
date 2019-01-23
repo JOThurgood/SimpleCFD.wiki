@@ -14,7 +14,7 @@ Viscosity and variable density are built on top of this core idea.
 
 * [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const) a version of the code for time-independent background atmospheres in hydrostatic equilibrium in the Low Mach regime (not fully incompressible, but still sound-proof). 
 
-*[CCAPS_vardens](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_vardens) a slimmed-down version of CCAPS which always runs in variable-density mode. 
+* [CCAPS_vardens](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_vardens) a slimmed-down version of CCAPS which always runs in variable-density mode. 
 
 ### Building the code
 Currently uses cmake to produce a makefile with the proper linking etc.
