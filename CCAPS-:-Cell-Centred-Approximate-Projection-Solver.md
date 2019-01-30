@@ -1,6 +1,6 @@
 # Overview
 
-CCAPS solves the incompressible flow equations 
+CCAPS (_Cell Centered Approximate Projection Solver_) solves the incompressible flow equations 
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;\mathbf{u}}{\partial&space;t}&space;&plus;&space;\left(&space;\mathbf{u}\cdot\mathbf{\nabla}&space;\right&space;)\mathbf{u}&space;&plus;&space;\nabla&space;p&space;=&space;\nu\nabla^2&space;\mathbf{u}&space;&plus;&space;\rho&space;\mathbf{g}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;\mathbf{u}}{\partial&space;t}&space;&plus;&space;\left(&space;\mathbf{u}\cdot\mathbf{\nabla}&space;\right&space;)\mathbf{u}&space;&plus;&space;\nabla&space;p&space;=&space;\nu\nabla^2&space;\mathbf{u}&space;&plus;&space;\rho&space;\mathbf{g}" title="\frac{\partial \mathbf{u}}{\partial t} + \left( \mathbf{u}\cdot\mathbf{\nabla} \right )\mathbf{u} + \nabla p = \nu\nabla^2 \mathbf{u} + \rho \mathbf{g}" /></a>
 
@@ -10,7 +10,9 @@ with the incompressible constraint
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" title="\mathbf{\nabla}\cdot\mathbf{u} = 0" /></a>
 
-using a "projection method". Currently can handle a uniform viscosity in the case of a homogenous fluid (where density is arbitrarily uniform and mass continuity is not actually solved), or an inviscid variable-density fluid. 
+using a " projection method". 
+
+Currently can handle a uniform viscosity in the case of a homogenous fluid (where density is arbitrarily uniform and mass continuity is not actually solved), or an inviscid variable-density fluid. 
 
 In short, it consists of (1) an explicit treatment of the advection using a dimensionally-unspilt, second-order accurate finite volume method (higher order Godunov) and (2) simultaneous projection of the resulting velocities onto the constraint manifold and pressure update by the solution of a Poisson equation (at both the half-and full time levels).
 
