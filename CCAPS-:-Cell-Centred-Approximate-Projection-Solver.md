@@ -2,9 +2,15 @@
 
 CCAPS solves the incompressible flow equations 
 
-`put equations here`
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;\mathbf{u}}{\partial&space;t}&space;&plus;&space;\left(&space;\mathbf{u}\cdot\mathbf{\nabla}&space;\right&space;)\mathbf{u}&space;&plus;&space;\nabla&space;p&space;=&space;\nu\nabla^2&space;\mathbf{u}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;\mathbf{u}}{\partial&space;t}&space;&plus;&space;\left(&space;\mathbf{u}\cdot\mathbf{\nabla}&space;\right&space;)\mathbf{u}&space;&plus;&space;\nabla&space;p&space;=&space;\nu\nabla^2&space;\mathbf{u}" title="\frac{\partial \mathbf{u}}{\partial t} + \left( \mathbf{u}\cdot\mathbf{\nabla} \right )\mathbf{u} + \nabla p = \nu\nabla^2 \mathbf{u}" /></a>
 
-using a "projection method". Currently can handle a uniform viscosity in the case of a homogenous (uniform density) fluid, or an inviscid variable-density fluid. 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{D&space;\rho}{D&space;t}&space;&plus;&space;\rho&space;\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{D&space;\rho}{D&space;t}&space;&plus;&space;\rho&space;\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" title="\frac{D \rho}{D t} + \rho \mathbf{\nabla}\cdot\mathbf{u} = 0" /></a>
+
+with the incompressible constraint
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" title="\mathbf{\nabla}\cdot\mathbf{u} = 0" /></a>
+
+using a "projection method". Currently can handle a uniform viscosity in the case of a homogenous fluid (where density is arbitrarily uniform and mass continuity is not actually solved), or an inviscid variable-density fluid. 
 
 In short, it consists of (1) an explicit treatment of the advection using a dimensionally-unspilt, second-order accurate finite volume method (higher order Godunov) and (2) simultaneous projection of the resulting velocities onto the constraint manifold and pressure update by the solution of a Poisson equation (at both the half-and full time levels).
 
@@ -12,7 +18,7 @@ Viscosity and variable density are built on top of this core idea.
 
 *Other separate versions of CCAPS exist for more specialised models*, see also:
 
-* [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const) a version of the code for time-independent background atmospheres in hydrostatic equilibrium in the Low Mach regime (not fully incompressible, but still sound-proof). 
+* [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const) a version of the code for time-independent background atmospheres in hydrostatic equilibrium in the Low Mach regime (which has a different divergence constraint / is not fully incompressible, but still sound-proof). 
 
 * [CCAPS_vardens](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_vardens) a slimmed-down version of CCAPS which always runs in variable-density mode. 
 
@@ -33,6 +39,11 @@ Currently uses cmake to produce a makefile with the proper linking etc.
     * `./bin/CCAPS`
 * There is a script to cleanup the output and the compiled binary
     * `./clean.sh`
+* And also scripts to automate some common build tasks
+    * `build.sh` complete clean build with all compiler optimisations , deletes standard outputs.
+    * `debug.sh` is as `build.sh` but with compiler debugging options.
+    * `make.sh` which just cleans binaries, output and rebuilds (does not rerun cmake)
+
 
 ### Editing the code setup and output
 
