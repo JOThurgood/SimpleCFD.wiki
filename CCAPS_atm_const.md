@@ -7,7 +7,26 @@ The code has been split into different versions because tracking options for the
 # Model / Algorithm 
 `ccaps_atm_const` solves the equations:
 
-BLAH! 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;\mathbf{u}}{\partial&space;t}&space;&plus;&space;\left(&space;\mathbf{u}\cdot\mathbf{\nabla}&space;\right&space;)\mathbf{u}&space;&plus;&space;\frac{\beta_0}{\rho}&space;\nabla&space;p^{\prime}&space;=&space;\rho^{\prime}&space;\mathbf{g}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;\mathbf{u}}{\partial&space;t}&space;&plus;&space;\left(&space;\mathbf{u}\cdot\mathbf{\nabla}&space;\right&space;)\mathbf{u}&space;&plus;&space;\frac{\beta_0}{\rho}&space;\nabla&space;p^{\prime}&space;=&space;\rho^{\prime}&space;\mathbf{g}" title="\frac{\partial \mathbf{u}}{\partial t} + \left( \mathbf{u}\cdot\mathbf{\nabla} \right )\mathbf{u} + \frac{\beta_0}{\rho} \nabla p^{\prime} = \rho^{\prime} \mathbf{g}" /></a>
+
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{D&space;\rho}{D&space;t}&space;&plus;&space;\rho&space;\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{D&space;\rho}{D&space;t}&space;&plus;&space;\rho&space;\mathbf{\nabla}\cdot\mathbf{u}&space;=&space;0" title="\frac{D \rho}{D t} + \rho \mathbf{\nabla}\cdot\mathbf{u} = 0" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathbf{\nabla}\cdot\left(&space;\beta_{0}&space;\mathbf{u}&space;\right)=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathbf{\nabla}\cdot\left(&space;\beta_{0}&space;\mathbf{u}&space;\right)=&space;0" title="\mathbf{\nabla}\cdot\left( \beta_{0} \mathbf{u} \right)= 0" /></a>
+
+where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\beta_{0}&space;=&space;\rho_{0}^{1/\gamma}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\beta_{0}&space;=&space;\rho_{0}^{1/\gamma}" title="\beta_{0} = \rho_{0}^{1/\gamma}" /></a>. 
+
+The above are obtained from the usual equations by defining a horizontally averaged base state that consists of a "background" density which is in hydro-static equilibrium and subtracting the quantities off, i.e.
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\rho(x,y,t)&space;=&space;\rho_{0}(y)&space;&plus;&space;\rho^\prime(x,y,t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\rho(x,y,t)&space;=&space;\rho_{0}(y)&space;&plus;&space;\rho^\prime(x,y,t)" title="\rho(x,y,t) = \rho_{0}(y) + \rho^\prime(x,y,t)" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=p(x,y,t)&space;=&space;p_{0}(y)&space;&plus;&space;p^\prime(x,y,t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(x,y,t)&space;=&space;p_{0}(y)&space;&plus;&space;p^\prime(x,y,t)" title="p(x,y,t) = p_{0}(y) + p^\prime(x,y,t)" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\rho_{0,j}&space;=&space;\frac{1}{N_x}\sum_{i}\rho_{ij}(t=0)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\rho_{0,j}&space;=&space;\frac{1}{N_x}\sum_{i}\rho_{ij}(t=0)" title="\rho_{0,j} = \frac{1}{N_x}\sum_{i}\rho_{ij}(t=0)" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{d&space;p_{0}}{dy}\hat{\mathbf{y}}&space;=&space;\rho_{0}\mathbf{g}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{d&space;p_{0}}{dy}\hat{\mathbf{y}}&space;=&space;\rho_{0}\mathbf{g}" title="\frac{d p_{0}}{dy}\hat{\mathbf{y}} = \rho_{0}\mathbf{g}" /></a>
+
+and supplementing with additional correction terms for the generalised pseudo incompressible regime described in Vasil+2013 .
 
 Using (more-or-less) the method outlined in [Chapter 15 of this book.](http://bender.astro.sunysb.edu/hydro_by_example/CompHydroTutorial.pdf) 
 
