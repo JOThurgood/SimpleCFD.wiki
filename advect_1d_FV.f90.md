@@ -1,11 +1,12 @@
 Solves the 1D linear advection equation in conservative form
-
+```
 a_t + [f(a)]_x=0
 f(a) = u*a
 a=a(x,t) (user defined)
-u=constant (user defined) (LATEX THIS)
+u=constant (user defined)
+``` 
 
-for given initial conditions with periodic boundaries, using a second order finite volume predictor corrector scheme and optional gradient limiters.
+for given initial conditions and control variables, with periodic boundaries, using a second order finite volume predictor corrector scheme and optional gradient limiters.
 
 
 The main use of this code is to:
@@ -14,6 +15,8 @@ The main use of this code is to:
 2. See the effect of different gradient limiters on the solution
 
 The code is more "complicated" than it needs to be for such a simple task, which could other wise be coded as a rather simple script. It is broken into various modules and subroutines in anticipation of the requirements of a more sophisticated hydrodynamics code, where such a structure would be useful. 
+
+Update - the code will now allow `t_end` to be set negative, and solves backwards in time. For linear advection this just amounts to choosing a negative `dt` and reversing the sense of the "upwinding" in the Riemann solve.
 
 
 ## User setup
