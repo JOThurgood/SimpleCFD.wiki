@@ -14,7 +14,7 @@ The code has been split into different versions because tracking options for the
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\mathbf{\nabla}\cdot\left(&space;\beta_{0}&space;\mathbf{u}&space;\right)=&space;0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathbf{\nabla}\cdot\left(&space;\beta_{0}&space;\mathbf{u}&space;\right)=&space;0" title="\mathbf{\nabla}\cdot\left( \beta_{0} \mathbf{u} \right)= 0" /></a>
 
-where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\beta_{0}&space;=&space;\rho_{0}^{1/\gamma}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\beta_{0}&space;=&space;\rho_{0}^{1/\gamma}" title="\beta_{0} = \rho_{0}^{1/\gamma}" /></a>. 
+where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\beta_{0}&space;=&space;p_{0}^{1/\gamma}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\beta_{0}&space;=&space;p_{0}^{1/\gamma}" title="\beta_{0} = p_{0}^{1/\gamma}" /></a>
 
 The above are obtained from the usual equations by defining a horizontally averaged base state that consists of a "background" density which is in hydro-static equilibrium and subtracting the quantities off, i.e.
 
