@@ -6,12 +6,11 @@ SimpleCFD repository contains the following solvers:
 ### Exact Solutions 
 [1D Exact Riemann Solver](https://github.com/JOThurgood/SimpleCFD/wiki/Exact-Riemann-solver)
 
-## Incompressible Flow
+## Incompressible / Low Mach Flow
 ### CCAPS - Cell Centred Approximate Projection Solver
 
 [CCAPS](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS-:-Cell-Centred-Approximate-Projection-Solver)
 
-## Low Mach Flow
 ### Steady background atmosphere in hydrostatic equilibrium 
 [CCAPS_atm_const](https://github.com/JOThurgood/SimpleCFD/wiki/CCAPS_atm_const)
 
